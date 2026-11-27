@@ -1,0 +1,14 @@
+{
+  "name": "voice-for-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Donut SMP themed browser voice rooms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
