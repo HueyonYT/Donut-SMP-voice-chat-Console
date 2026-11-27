@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17100b"><title>Donut SMP Voice</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="wrap"><header><div class="mark">🍩</div><div><p class="eyebrow">DONUT SMP COMMUNITY</p><h1>VOICE FOR CONSOLE</h1></div></header>
+<section class="panel"><p class="eyebrow">PARTY CHAT</p><h2>Pull up and talk</h2><p class="muted">Join from a phone, tablet or computer while you play Minecraft on console.</p>
+<form id="join-form"><label>Minecraft username / Gamertag<input id="username" maxlength="20" placeholder="Your gamertag" required></label><label>Room code<input id="room" maxlength="32" placeholder="e.g. donut-squad" required></label><button type="submit" id="join">Join voice room</button></form>
+<div id="status" role="status">Not connected</div><div class="controls"><button id="mute" disabled>Mute mic</button><button id="leave" class="secondary" disabled>Leave room</button></div>
+<div class="members"><span>Players in room</span><strong id="count">0 / 12</strong></div><ul id="peers"></ul></section>
+<footer><p>This website was made by Huey · YouTube: @reallyheuy</p><p>Shoutout to my boy for helping me.</p><small>Independent community project. Not affiliated with Mojang, Microsoft or Donut SMP. Gamertags are display names only and are not verified.</small></footer></main><script src="/socket.io/socket.io.js"></script><script src="/app.js"></script></body></html>
